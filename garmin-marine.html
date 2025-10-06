@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Marine Items</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+    .heading {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 100px;
+    }
+    .container-fluid {
+      background-image: linear-gradient(rgb(19, 18, 18), rgb(80, 79, 79));
+      padding: 10px;
+    }
+    
+    .navbar {
+      --bs-navbar-padding-x: 0;
+      --bs-navbar-padding-y: 0rem;
+    }
+    .navbar-brand img{
+      height: 36px;
+      width: 36px;
+    }
+    button{
+      border-radius: 15px;
+    }
+    body {
+      background: linear-gradient(to right, #5f2c82, #49a09d);
+    }
+    </style>
+</head>
+<body>
+  <header>
+
+    <nav class="navbar navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+  
+  <!-- Logo Section -->
+        <a class="navbar-brand d-flex align-items-center me-auto" href="">
+          <!-- Image Logo and Loading Indicator -->
+          <div id="logo-container" class="me-3 d-flex align-items-center justify-content-center"
+            style="width: 36px; height: 36px;">
+            <span id="loading-spinner" class="spinner-border text-amber" role="status" style="display: none;">
+              <span class="visually-hidden">Loading...</span>
+            </span>
+            <img id="logo-img" src="images/garmin-logo.png " alt="Guadiance Logo" class="rounded">
+          </div>
+          <!-- Brand Name -->
+          <span class="text-light h5 fw-bold mb-0">
+            Garmin
+          </span>
+        </a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel"><b>Contents</b></h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/garmin-home.html"><b>Home</b></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/garmin-contact.html"><b>Cotact</b></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/garmin-last.html"><b>Automobiles</b></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/garmin-tracking.html"><b><u>Marine</u></b></a>
+                </li>
+                
+                
+                
+              </ul>
+              <button class="btn btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop" aria-controls="staticBackdrop">
+                View Your Cart
+              </button>
+              
+              
+            </ul>
+            
+          </div>
+        </div>
+      </div>
+    </nav>  
+  </header>
+<br>    
+    <h1 class="heading"> Our Marine items </h1>
+  <br><br><br><br><br>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/Reactor 40 Hydraulic Corepack with Smart Pump v2.jpg" class="card-img-top" alt="...">
+        <div class="card-body text-bg-dark">
+          <h5 class="card-title">Reactor 40 Hydraulic Corepack with Smart Pump v2</h5>
+          <p class="card-text ">Pushing toward the podium?  Train your best, perform your best, and put yourself in the running at your next race.</p>
+        </div>
+        <div class="card-footer text-bg-dark">
+          <small class="text-body-secondary"><button onclick="addcart('Reactor 40 Hydraulic Corepack with Smart Pump v2')">Add To Cart</button></small>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/Reactor 40 Steer by wire Standrd Core pack.webp" class="card-img-top" alt="...">
+        <div class="card-body text-bg-dark">
+          <h5 class="card-title">Reactor 40 Steer by wire Standrd Corepack</h5>
+          <p class="card-text">Pushing toward the podium?  Train your best, perform your best, and put yourself in the running at your next race..</p>
+        </div>
+        <div class="card-footer text-bg-dark">
+          <small class="text-body-secondary"><button onclick="addcart('Reactor 40 Steer by wire Standrd Corepack')">Add To Cart</button></small>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/Reactor 40 Steer by wire Standrd Corepack for Volvo-penta.webp" class="card-img-top" alt="...">
+        <div class="card-body text-bg-dark">
+          <h5 class="card-title">Reactor 40 Steer by wire Standrd Corepack for Volvo-penta</h5>
+          <p class="card-text">Pushing toward the podium?  Train your best, perform your best, and put yourself in the running at your next race..</p>
+        </div>
+        <div class="card-footer text-bg-dark">
+          <small class="text-body-secondary"><button onclick="addcart('Reactor 40 Steer by wire Standrd Corepack for Volvo-penta')">Add To Cart</button></small>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/GHC.webp" class="card-img-top" alt="...">
+        <div class="card-body text-bg-dark">
+          <h5 class="card-title">GHC™ 50 Marine Autopilot Instrument</h5>
+          <p class="card-text">Pushing toward the podium?  Train your best, perform your best, and put yourself in the running at your next race..</p>
+        </div>
+        <div class="card-footer text-bg-dark">
+          <small class="text-body-secondary"><button onclick="addcart('GHC™ 50 Marine Autopilot Instrument')">Add To Cart</button></small>
+        </div>
+      </div>  
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/Reactor 40 kicker auto pilot.jpg" class="card-img-top" alt="...">
+        <div class="card-body text-bg-dark">
+          <h5 class="card-title">Reactor 40 Kicker Autopilot</h5>
+          <p class="card-text">Pushing toward the podium?  Train your best, perform your best, and put yourself in the running at your next race..</p>
+        </div>
+        <div class="card-footer text-bg-dark">
+          <small class="text-body-secondary"><button onclick="addcart('Reactor 40 Kicker Autopilot')">Add To Cart</button></small>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">    
+        <img src="images/GPSMAP 9000.jpg" class="card-img-top" alt="...">
+        <div class="card-body text-bg-dark">
+          <h5 class="card-title">GPSMAP 9000</h5>
+          <p class="card-text">Pushing toward the podium?  Train your best, perform your best, and put yourself in the running at your next race..</p>
+        </div>
+        <div class="card-footer text-bg-dark">
+          <small class="text-body-secondary"><button onclick="addcart('GPSMAP 9000')">Add To Cart</button></small>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/GMR xHD3.jpg" class="card-img-top" alt="...">
+        <div class="card-body text-bg-dark">
+          <h5 class="card-title">GMR xHD3</h5>
+          <p class="card-text">Pushing toward the podium?  Train your best, perform your best, and put yourself in the running at your next race..</p>
+        </div>
+        <div class="card-footer text-bg-dark">
+          <small class="text-body-secondary"><button onclick="addcart('GMR xHD3')">Add To Cart</button></small>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+         <img src="images/GMR Fantom.jpg" class="card-img-top" alt="...">
+        <div class="card-body text-bg-dark">
+          <h5 class="card-title">GMR Fantom</h5>
+          <p class="card-text">Pushing toward the podium?  Train your best, perform your best, and put yourself in the running at your next race..</p>
+        </div>
+        <div class="card-footer text-bg-dark">
+          <small class="text-body-secondary"><button onclick="addcart('GMR Fantom')">Add To Cart</button></small>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/GMR 18 HD3.jpg" class="card-img-top" alt="...">
+        <div class="card-body text-bg-dark">
+          <h5 class="card-title">GMR 18 HD3</h5>
+          <p class="card-text">Pushing toward the podium?  Train your best, perform your best, and put yourself in the running at your next race..</p>
+        </div>
+        <div class="card-footer text-bg-dark">
+          <small class="text-body-secondary"><button onclick="addcart('GMR 18 HD3')">Add To Cart</button></small>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="offcanvas offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="staticBackdropLabel">Garmin's trolley </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div>
+      <ol id="Cartlist"></ol>
+      </div>
+    </div>
+  </div>
+  <div class="b-example-divider"></div>
+<div class="container">
+    <footer class="py-3 my-4">
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+            <li class="nav-item">
+                <a href="#" class="nav-link px-2 text-body-secondary">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="" class="nav-link px-2 text-body-secondary">Features</a>
+            </li>
+            <li class="nav-item">
+                <a href="" class="nav-link px-2 text-body-secondary">Pricing</a>
+            </li>   
+            <li class="nav-item">
+                <a href="" class="nav-link px-2 text-body-secondary">FAQs</a>
+            </li>
+            <li class="nav-item">
+                <a href="" class="nav-link px-2 text-body-secondary">About</a>
+            </li>
+        </ul>
+        <p class="text-center text-body-secondary">&copy;2025 Company, Inc</p>
+    </footer>
+</div>
+  <script>
+    const Cartlist = document.getElementById("Cartlist")
+
+    function addcart(items){
+      const li = document.createElement("li")
+      li.textContent = items
+      Cartlist.appendChild(li)
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

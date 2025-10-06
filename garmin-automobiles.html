@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .navbar {
+      --bs-navbar-padding-x: 0;
+      --bs-navbar-padding-y: 0rem;
+    }
+    .navbar-brand img{
+      height: 36px;
+      width: 36px;
+    }
+    .container-fluid {
+      padding: 10px;
+    }
+    body {
+      background: linear-gradient(to right, #5f2c82, #49a09d);
+    }
+    .heading {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 100px;
+    }
+    button{
+        border-radius: 15px;
+    }
+    </style>
+
+</head>
+<body>
+    <header>
+    <nav class="navbar navbar-dark bg-dark fixed-top">
+    <div class="container-fluid">
+
+<!-- Logo Section -->
+      <a class="navbar-brand d-flex align-items-center me-auto" href="">
+        <!-- Image Logo and Loading Indicator -->
+        <div id="logo-container" class="me-3 d-flex align-items-center justify-content-center"
+          style="width: 36px; height: 36px;">
+          <span id="loading-spinner" class="spinner-border text-amber" role="status" style="display: none;">
+            <span class="visually-hidden">Loading...</span>
+          </span>
+          <img id="logo-img" src="images/garmin-logo.png " alt="Guadiance Logo" class="rounded">
+        </div>
+        <!-- Brand Name -->
+        <span class="text-light h5 fw-bold mb-0">
+          Garmin
+        </span>
+      </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel"><b>Contents</b></h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/garmin-home.html"><b>Home</b></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/garmin-contact.html"><b>Cotact</b></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/garmin-last.html"><b><u>Automobiles</u></b></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="http://127.0.0.1:5500/garmin-tracking.html"><b>Marine</b></a>
+              </li>
+            
+            
+          </ul>
+          
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+<h1 class="heading">Automobiles</h1>
+<br><br><br><br><br>
+<div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100">
+      <img src="images/Garmin Catalyst Driving Performance Optimizer.webp" class="card-img-top" alt="...">
+      <div class="card-body text-bg-dark">
+        <h5 class="card-title">Garmin Catalyst Driving Performance Optimizer</h5>
+        <p class="card-text">Pushing toward the podium? Get this lightweight smartwatch on your wrist. Train your best, perform your best, and put yourself in the running at your next race.</p>
+      </div>
+      <div class="card-footer text-bg-dark">
+        <small class="text-body-secondary"><button onclick="addcart('Garmin Catalyst Driving Performance Optimizer')">Add To Cart</button></small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="images/Garmin Dash cam.webp" class="card-img-top" alt="...">
+      <div class="card-body text-bg-dark">
+        <h5 class="card-title">Garmin Dash cam</h5>
+        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+      </div>
+      <div class="card-footer text-bg-dark">
+        <small class="text-body-secondary"><button onclick="addcart('Garmin Dash cam')">Add To Cart</button></small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="images/Garmin Drive.webp" class="card-img-top" alt="...">
+      <div class="card-body text-bg-dark">
+        <h5 class="card-title">Garmin Drive</h5>
+        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+      </div>
+      <div class="card-footer text-bg-dark">
+        <small class="text-body-secondary"><button onclick="addcart('Garmin Drive')">Add To Cart</button></small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="images/Group Ride Radio.jpg" class="card-img-top" alt="...">
+      <div class="card-body text-bg-dark">
+        <h5 class="card-title">Group Ride Radio</h5>
+        <p class="card-text">Device for location sharing and voice communication options; compatible with selecct navigators.
+
+            <br><br>
+            Price = $399.99 USD
+            </p>
+      </div>
+      <div class="card-footer text-bg-dark">
+        <small class="text-body-secondary "><button onclick="addcart('Group Ride Radio')">Add To Cart</button></small>
+      </div>
+    </div>  
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="images/Handlebar Controller.jpg" class="card-img-top" alt="...">
+      <div class="card-body text-bg-dark">
+        <h5 class="card-title">Handlebar Controller</h5>
+        <p class="card-text">You're a motorcycle rider or powersports enthusiast. You want to put control of your navigator at your fingertips so your hands can stay on the grips.
+            <br><br>
+            Price = $149.99 USD
+        </p>
+      </div>
+      <div class="card-footer text-bg-dark">
+        <small class="text-body-secondary"><button onclick="addcart('Handlebar Controller')">Add To Cart</button></small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">    
+      <img src="images/inReach mini 2.webp" class="card-img-top" alt="...">
+      <div class="card-body text-bg-dark">
+        <h5 class="card-title">inReach Mini 2</h5>
+        <p class="card-text">SOS satellite communicator with navigation and two-way text messaging beyond cell service.
+
+            <br><br>
+            Price = $249.99 USD
+        </p>
+      </div>
+      <div class="card-footer text-bg-dark">
+        <small class="text-body-secondary"><button onclick="addcart('inReach Mini 2')">Add To Cart</button></small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="images/Tread.webp" class="card-img-top" alt="...">
+      <div class="card-body text-bg-dark">
+        <h5 class="card-title">Tread</h5>
+        <p class="card-text">Rugged all-terrain GPS navigators.
+
+
+            <br><br>
+            Price = $599.99 USD
+        </p>
+      </div>
+      <div class="card-footer text-bg-dark">
+        <small class="text-body-secondary"><button onclick="addcart('Tread')">Add To Cart</button></small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+       <img src="images/zumo.webp" class="card-img-top" alt="...">
+      <div class="card-body text-bg-dark">
+        <h5 class="card-title">zumo</h5>
+        <p class="card-text">Rugged motorcycle GPS navigators.
+            <br><br>
+            Price = $599.99 USD
+        </p>
+      </div>
+      <div class="card-footer text-bg-dark">
+        <small class="text-body-secondary"><button onclick="addcart('zumo')">Add To Cart</button></small>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="images/zumo R1 Radar.jpg" class="card-img-top" alt="...">
+      <div class="card-body text-bg-dark">
+        <h5 class="card-title">zumo R1 Radar</h5>
+        <p class="card-text">This card has supporting text below as a natural lead-in to additional content.</p>
+      </div>
+      <div class="card-footer text-bg-dark">
+        <small class="text-body-secondary"><button onclick="addcart('zumo R1 Radar')">Add To Cart</button></small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="offcanvas offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="staticBackdropLabel">Garmin's trolley </h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div>
+    <ol id="Cartlist"></ol>
+    </div>
+  </div>
+</div>
+<div class="b-example-divider"></div>
+<div class="container">
+    <footer class="py-3 my-4">
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+            <li class="nav-item">
+                <a href="#" class="nav-link px-2 text-body-secondary">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="" class="nav-link px-2 text-body-secondary">Features</a>
+            </li>
+            <li class="nav-item">
+                <a href="" class="nav-link px-2 text-body-secondary">Pricing</a>
+            </li>
+            <li class="nav-item">
+                <a href="" class="nav-link px-2 text-body-secondary">FAQs</a>
+            </li>
+            <li class="nav-item">
+                <a href="" class="nav-link px-2 text-body-secondary">About</a>
+            </li>
+        </ul>
+        <p class="text-center text-body-secondary">&copy;2025 Company, Inc</p>
+    </footer>
+</div>
+<script>
+  const Cartlist = document.getElementById("Cartlist")
+
+  function addcart(items){
+    const li = document.createElement("li")
+    li.textContent = items
+    Cartlist.appendChild(li)
+  }
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
